@@ -1,0 +1,38 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.log
+
+# IDE
+.vs/
+.vscode/
+.idea/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Builds / paquetes
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Descargas locales
+/_descargas/
+
+# OS
+.DS_Store
+Thumbs.db
